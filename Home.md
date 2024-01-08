@@ -12,5 +12,5 @@
 
 - [Introducction to Automake/Autoconf](https://yewtu.be/watch?v=4VVdAM6c3AM)
 
-### [TODO](/todo)
-### [Implementation details](/implementation)
+### [TODO](https://github.com/clballes/Webserver_42/wiki/todo)
+### [Implementation details](https://github.com/clballes/Webserver_42/wiki/implementation)
