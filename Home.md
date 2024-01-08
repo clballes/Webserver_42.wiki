@@ -1,6 +1,3 @@
-- [TODO](https://github.com/clballes/Webserver_42/wiki/todo)
-- [Implementation details](https://github.com/clballes/Webserver_42/wiki/implementation)
-
 ## Sockets and network interface
 
 - [Beej's guide to network programming](https://beej.us/guide/bgnet/html/)
