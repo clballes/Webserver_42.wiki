@@ -1,0 +1,1 @@
+* que fer quan root es empty, default path
